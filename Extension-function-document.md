@@ -5,7 +5,8 @@ extension View {
         UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
     }
 }
-
+```
+```swift
 extension View {
     func modifier<ModifiedContent: View>(
         @ViewBuilder body: (_ content: Self) -> ModifiedContent
